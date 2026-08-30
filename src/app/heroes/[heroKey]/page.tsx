@@ -34,7 +34,7 @@ export default async function HeroPage({ params }: HeroPageProps) {
               alt={`Foto de ${hero.name}`}
               width={600}
               height={600}
-              className="h-full w-full object-cover"
+              className="aspect-square self-start w-full object-cover"
             />
           <div>
             <CardHeader>
@@ -69,6 +69,34 @@ export default async function HeroPage({ params }: HeroPageProps) {
             </CardContent>
           </div>
         </Card>
+
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold">Habilidades</h2>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            {hero.abilities.map((ability) => (
+              <Card key={ability.name}>
+                <CardHeader className="flex flex-row items-center gap-4">
+                  <Image
+                    src={ability.icon}
+                    alt={`Ícone da habilidade ${ability.name}`}
+                    width={64}
+                    height={64}
+                    className="size-16 shrink-0 rounded-lg bg-zinc-900 p-2 object-contain"
+                  />
+
+                  <CardTitle>{ability.name}</CardTitle>
+                </CardHeader>
+
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">
+                    {ability.description}
+                  </p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </section>
       </div>
     </main>
   )

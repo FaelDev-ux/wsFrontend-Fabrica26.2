@@ -7,6 +7,12 @@ export interface Hero {
   gamemodes: string[];
 }
 
+export interface HeroAbility {
+  name: string;
+  description: string;
+  icon: string;
+}
+
 export interface HeroDetails {
   name: string;
   description: string;
@@ -16,4 +22,5 @@ export interface HeroDetails {
   location: string;
   age: number | null;
   birthday: string | null;
+  abilities: HeroAbility[];
 }
