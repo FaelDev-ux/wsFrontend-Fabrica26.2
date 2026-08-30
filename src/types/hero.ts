@@ -6,3 +6,14 @@ export interface Hero {
   subrole: string;
   gamemodes: string[];
 }
+
+export interface HeroDetails {
+  name: string;
+  description: string;
+  portrait: string;
+  role: string;
+  subrole: string;
+  location: string;
+  age: number | null;
+  birthday: string | null;
+}
