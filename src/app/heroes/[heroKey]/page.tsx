@@ -26,7 +26,7 @@ export default async function HeroPage({ params }: HeroPageProps) {
     <main className="min-h-screen p-4 sm:p-8">
       <div className="mx-auto max-w-5xl space-y-6">
         <Button asChild variant="outline">
-          <Link href="/">Voltar para lista</Link>
+          <Link href="/heroes">Voltar para lista</Link>
         </Button>
         <Card className="grid overflow-hidden md:grid-cols-2">
             <Image
