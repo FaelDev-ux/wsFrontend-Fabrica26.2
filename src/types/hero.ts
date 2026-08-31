@@ -7,10 +7,20 @@ export interface Hero {
   gamemodes: string[];
 }
 
+export interface HeroAbilityVideoLink {
+  mp4: string;
+  webm: string;
+}
+
+export interface HeroAbilityVideo {
+  thumbnail: string;
+  link: HeroAbilityVideoLink;
+}
 export interface HeroAbility {
   name: string;
   description: string;
   icon: string;
+  video: HeroAbilityVideo;
 }
 
 export interface HeroDetails {
