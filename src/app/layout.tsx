@@ -8,8 +8,11 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Overwatch",
+  title: "Ominipedia",
   description: "Projeto de estudo com Next.js e TypeScript.",
+  icons: {
+    icon: "/images/icon.svg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

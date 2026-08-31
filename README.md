@@ -81,3 +81,6 @@ npm run build    # Gera a versão de produção
 npm run start    # Executa a versão de produção
 npm run lint     # Analisa o código com ESLint
 ```
+## Demonstração
+
+Acesse o projeto: [OminiPedia](https://ws-frontend-fabrica26-2-puce.vercel.app/)

@@ -12,7 +12,7 @@ export default function Home() {
       muted
       playsInline
       preload="auto"
-      poster="/images/background.jpeg"
+      poster="/images/background.png"
       aria-hidden="true"
       className="absolute inset-0 -z-20 h-full w-full object-cover"
     >
